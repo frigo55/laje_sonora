@@ -168,7 +168,7 @@ h1, h2, h3 {
     background-color: var(--caixa-dagua);
  }
   
- .foto-amarelo {
+ .foto-amarela {
     background-color: var(--fita);
  }
  
@@ -228,7 +228,7 @@ h1, h2, h3 {
 }
 
 .filtros {
-    margim-top: 48px;
+    margin-top: 48px;
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
@@ -251,7 +251,7 @@ h1, h2, h3 {
 }
 
 .oficina {
-    padding-top: 32px;
+    padding: 32px 0px;
     padding-bottom: 32px;
     border-top: 3px solid var(--tinta);
     display: flex;
@@ -275,7 +275,6 @@ h1, h2, h3 {
 }
 
 .etiquetas {
-    margin-top: 16px;
     display: flex;
     gap: 8px;
 }

@@ -1,3 +1,4 @@
+index.css
 * {
     margin: 0;
     padding: 0;
@@ -6,44 +7,38 @@
 
 :root {
     --concreto: #E2DFD8;
-
-    --concreto-escuro:  #CBC7BE;
-
+    --concreto-escuro: #CBC7BE;
     --tinta: #0F1E3D;
-
     --caixa-dagua: #1F5FBF;
-
     --fita: #F3C623;
-
     --branco: #FFFFFF;
-
-    --fonte-cartaz: "Big Shoulders", "Arial Narrow", sans-serif;
-
+    
+    --fonte-cartaz: "Big Shoulders Display", "Arial Narrow", sans-serif;
     --fonte-texto: "Archivo", Arial, sans-serif;
 }
 
-body { 
+body {
+    background-color: var(--concreto);
+    color: var(--tinta);
+    font-family: var(--fonte-texto);
     font-size: 17px;
     line-height: 1.55;
-    font-family: var(--fonte-texto);
-    background-color: var(--concreto);
-    color: var(--tinta)
 }
 
 a {
-    color: inherit
+    color: inherit;
 }
 
 h1, h2, h3 {
     font-family: var(--fonte-cartaz);
-    line-height: 0.95;
     font-weight: 900;
+    line-height: 0.95;
 }
 
 .conteudo {
     max-width: 1200px;
     margin-inline: auto;
-    padding-inline: 32px; 
+    padding-inline: 32px;
 }
 
 .topo {
@@ -74,11 +69,10 @@ h1, h2, h3 {
 
 .menu a:hover {
     border-bottom-color: var(--tinta);
-
 }
 
 .menu a.atual {
-    border-color: var(--fita);
+    border-bottom-color: var(--fita);
 }
 
 .cartazes {
@@ -88,18 +82,18 @@ h1, h2, h3 {
 }
 
 .cartaz {
-    margin: 40px;
+    padding: 40px;
 }
 
 .cartaz-principal {
-    background-color:  var(--caixa-dagua);
+    background-color: var(--caixa-dagua);
     color: var(--branco);
-    display: flex 2;
+    flex: 2;
 }
 
 .cartaz-principal h1 {
     font-size: 132px;
-    width: 9ch;
+    max-width: 9ch;
 }
 
 .cartaz-lateral {
@@ -118,10 +112,12 @@ h1, h2, h3 {
 }
 
 .botao {
-    background-color: white;
+    display: inline-block;
+    background-color: var(--tinta);
+    color: var(--branco);
     font-weight: 700;
     text-decoration: none;
-    padding: 10px 20px;
+    padding: 16px 28px;
     border: none;
     font-family: var(--fonte-texto);
     font-size: 17px;
@@ -129,77 +125,78 @@ h1, h2, h3 {
 }
 
 .botao:hover {
-    background-color:  var(--caixa-dagua);
-}
-
-.cartaz-lateral {
-    align-items: flex-start;
+    background-color: var(--caixa-dagua);
 }
 
 .secao {
     margin-top: 96px;
 }
- .titulo-secao {
+
+.titulo-secao {
     font-size: 64px;
     margin-bottom: 32px;
- }
+}
 
- .cards {
+.cards {
     display: flex;
     flex-wrap: wrap;
     gap: 24px;
- }
+}
 
- .card {
-    background-color: white;
-    border: solid 3px black ;
+.card {
+    background-color: var(--branco);
+    border: 3px solid var(--tinta);
     flex: 1 1 340px;
- }
+}
 
- .card .foto {
+.card .foto {
     height: 170px;
- }
+}
 
- .foto {
+.foto {
     background-color: var(--concreto-escuro);
- }
+}
 
- .foto-azul {
+.foto-azul {
     background-color: var(--caixa-dagua);
- }
-  
- .foto-amarelo {
+}
+
+.foto-amarela {
     background-color: var(--fita);
- }
- 
- .foto-tinta {
+}
+
+.foto-tinta {
     background-color: var(--tinta);
- }
+}
 
- .card-texto {
+.card-texto {
     padding: 24px;
- }
+}
 
- .card h3 {
+.card h3 {
     font-size: 36px;
     margin-bottom: 12px;
- }
+}
 
 .card-info {
     margin-top: 20px;
-    padding: 16px;
+    padding-top: 16px;
     border-top: 2px solid var(--concreto-escuro);
     font-weight: 600;
     font-size: 15px;
+    display: flex;
+    justify-content: space-between;
 }
 
 .passos {
+    display: flex;
     gap: 24px;
 }
+
 .passo {
-    border: 6px solid var(--tinta);
+    border-top: 6px solid var(--tinta);
     padding-top: 20px;
-    height: 100%;
+    flex: 1;
 }
 
 .passo-numero {
@@ -212,30 +209,29 @@ h1, h2, h3 {
 
 .passo h3 {
     font-size: 32px;
-    border-top: 8px;
     margin-block: 8px 12px;
 }
 
-.rodape  {
+.rodape {
     margin-top: 120px;
     background-color: var(--tinta);
     color: var(--concreto);
-    padding-top: 56px;
-    padding-bottom: 56px;
+    padding-block: 56px;
 }
 
 .rodape-colunas {
     display: flex;
+    justify-content: space-between;
     gap: 40px;
 }
 
 .rodape-coluna {
-   flex: 1;
+    flex: 1;
 }
 
 .rodape h4 {
     font-family: var(--fonte-cartaz);
     font-size: 28px;
-    color: var(--tinta);
+    color: var(--fita);
     margin-bottom: 12px;
 }
